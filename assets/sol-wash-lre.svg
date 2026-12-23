@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="169" height="218" viewBox="0 0 169 218" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Diagonal wash &#226;&#128;&#148; lower right edge" d="M169 0V121L95 218H0L169 0Z" fill="url(#paint0_linear_0_67)"/>
+<defs>
+<linearGradient id="paint0_linear_0_67" x1="84.5" y1="0" x2="84.5" y2="218" gradientUnits="userSpaceOnUse">
+<stop stop-color="#BDC6D3" stop-opacity="0"/>
+<stop offset="1" stop-color="#BAC4D1" stop-opacity="0.41"/>
+</linearGradient>
+</defs>
+</svg>

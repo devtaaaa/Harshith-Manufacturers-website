@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="154" height="196" viewBox="0 0 154 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Red diagonal accent &#226;&#128;&#148; upper left" d="M0 0L154 196L65 180L0 101V0Z" fill="url(#paint0_linear_0_23)"/>
+<defs>
+<linearGradient id="paint0_linear_0_23" x1="77" y1="0" x2="77" y2="196" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FB080C"/>
+<stop offset="0.34" stop-color="#FB080C"/>
+<stop offset="0.67" stop-color="#FF5140" stop-opacity="0.72"/>
+<stop offset="1" stop-color="#F9E5E7" stop-opacity="0.14"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="72" height="95" viewBox="0 0 72 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Red diagonal accent &#226;&#128;&#148; right lower" d="M72 0V95H0L72 0Z" fill="url(#paint0_linear_0_72)"/>
+<defs>
+<linearGradient id="paint0_linear_0_72" x1="36" y1="0" x2="36" y2="95" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF2A26" stop-opacity="0.85"/>
+<stop offset="1" stop-color="#FF6D65" stop-opacity="0.38"/>
+</linearGradient>
+</defs>
+</svg>

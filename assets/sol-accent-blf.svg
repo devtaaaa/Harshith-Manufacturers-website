@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="130" height="150" viewBox="0 0 130 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Red diagonal fold &#226;&#128;&#148; bottom left" d="M0 0L130 150H94L0 38V0Z" fill="url(#paint0_linear_0_52)"/>
+<defs>
+<linearGradient id="paint0_linear_0_52" x1="65" y1="0" x2="65" y2="150" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E30314" stop-opacity="0.72"/>
+<stop offset="1" stop-color="#BF060F" stop-opacity="0.61"/>
+</linearGradient>
+</defs>
+</svg>
